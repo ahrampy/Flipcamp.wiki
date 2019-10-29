@@ -64,7 +64,7 @@
         first_name: Adrian,
         last_name: Rampy,
         email: jk@mail.com
-      }
+      },
       2: {
         id: 2,
         first_name: John,
