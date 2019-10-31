@@ -31,10 +31,10 @@
 | column name |    type  |             details             |
 |:-----------:|:--------:|:-------------------------------:|
 | id          | integer  | not null, primary key           |
-| rating      | integer  | not null                        |
-| body        | string   | not null                        |
 | site_id     | integer  | not null, indexed, foreign key  |
 | user_id     | integer  | not null, indexed, foreign key  |
+| rating      | integer  | not null                        |
+| body        | string   | not null                        |
 | created at  | datetime | not null                        |
 | updated at  | datetime | not null                        |
 
