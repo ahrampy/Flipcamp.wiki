@@ -3,9 +3,11 @@
 | column name | data type |        details        | 
 |:-----------:|:---------:|:---------------------:|
 | id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
 | title       | string    | not null, indexed     |
-| location    | string    | not null, indexed     |
-| type        | string    | not null              |
+| lat         | float     | not null, indexed     |
+| lng         | float     | not null, indexed     |
+| type        | string    | not null, indexed     |
 | cost        | integer   | not null, indexed     |
 | max_guests  | integer   | not null              |
 | created at  | datetime  | not null              |
