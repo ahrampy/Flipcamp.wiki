@@ -3,8 +3,8 @@
 |   column name   |   type   |          details          |
 |:---------------:|:--------:|:-------------------------:|
 | id              | integer  | not null, primary key     |
-| first_name      | string   | not null, indexed         |
-| last_name       | string   | not null, indexed         |
+| first_name      | string   | not null                  |
+| last_name       | string   | not null                  |
 | email           | string   | not null, indexed, unique |
 | password_digest | string   | not null                  |
 | session_token   | string   | not null, indexed, unique |
@@ -34,7 +34,7 @@
 | site_id     | integer  | not null, indexed, foreign key |
 | user_id     | integer  | not null, indexed, foreign key |
 | check_in    | datetime | not null                       |
-| check_out   | integer  | not null                       |
+| check_out   | datetime | not null                       |
 | num_guests  | integer  | not null                       |
 | created at  | datetime | not null                       |
 | updated at  | datetime | not null                       |
