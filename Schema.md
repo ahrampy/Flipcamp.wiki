@@ -1,3 +1,16 @@
+## Users
+
+|   column name   |   type   |          details          |
+|:---------------:|:--------:|:-------------------------:|
+| id              | integer  | not null, primary key     |
+| first_name      | string   | not null, indexed         |
+| last_name       | string   | not null, indexed         |
+| email           | string   | not null, indexed, unique |
+| password_digest | string   | not null                  |
+| session_token   | string   | not null, indexed, unique |
+| created at      | datetime | not null                  |
+| updated at      | datetime | not null                  |
+
 ## Sites
 
 | column name | data type |        details        | 
@@ -37,16 +50,3 @@
 | body        | string   | not null                        |
 | created at  | datetime | not null                        |
 | updated at  | datetime | not null                        |
-
-## Users
-
-|   column name   |   type   |          details          |
-|:---------------:|:--------:|:-------------------------:|
-| id              | integer  | not null, primary key     |
-| first_name      | string   | not null, indexed         |
-| last_name       | string   | not null, indexed         |
-| email           | string   | not null, indexed, unique |
-| password_digest | string   | not null                  |
-| session_token   | string   | not null, indexed, unique |
-| created at      | datetime | not null                  |
-| updated at      | datetime | not null                  |
