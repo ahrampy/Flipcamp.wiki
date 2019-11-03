@@ -6,7 +6,7 @@
 * User must be logged in to view and use site features
 
 ### 3. Sites (2 days)
-* Sites can be created, updated and deleted by their hosts
+* Sites can be created, edited and deleted by their hosts
 * Sites have a show page with all relevant information
 * Sites display location through the Google Maps API
 
@@ -15,7 +15,7 @@
 * Bookings have a show page for each user
 
 ### 5. Reviews (1 day)
-* Reviews can be created and viewed within Sites
+* Reviews can be created, edited, deleted and viewed within Sites
 
 ### 6. Search (2 days)
 * Sites can filtered by location, availability and price
