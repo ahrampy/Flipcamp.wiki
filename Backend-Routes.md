@@ -12,7 +12,7 @@
 
 ### sites
 * GET / api/sites - returns site index
-* GET / api/site - returns site
+* GET / api/site/:id - returns site
 * POST / api/sites - creates a site
 * PACTH / api/sites/:id - edits a site
 * DELETE / api/sites/:id - removes a site
