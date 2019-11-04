@@ -26,6 +26,8 @@
 | created at  | datetime  | not null              |
 | updated at  | datetime  | not null              |
 
+* user_id belongs to a user
+
 ## Bookings
 
 | column name |    type  |            details             |
@@ -39,6 +41,9 @@
 | created at  | datetime | not null                       |
 | updated at  | datetime | not null                       |
 
+* user_id belongs the user that booked the site
+* site_id belongs the site booked
+
 ## Reviews
 
 | column name |    type  |             details             |
@@ -50,3 +55,6 @@
 | body        | string   | not null                        |
 | created at  | datetime | not null                        |
 | updated at  | datetime | not null                        |
+
+* user_id belongs the user that wrote the review
+* site_id belongs to the reviewed site
