@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 
 |    column name    |   type   |          details          |
 |:-----------------:|:--------:|:-------------------------:|
@@ -11,7 +11,7 @@
 | `created at`      | datetime | not null                  |
 | `updated at`      | datetime | not null                  |
 
-## `Sites`
+## `sites`
 
 |  column name  | data type |        details        | 
 |:-------------:|:---------:|:---------------------:|
@@ -28,7 +28,7 @@
 
 * `user_id` belongs to a `user`
 
-## `Bookings`
+## `bookings`
 
 |  column name  |    type  |            details             |
 |:-------------:|:--------:|:------------------------------:|
@@ -44,7 +44,7 @@
 * `user_id` belongs to the `user` that has a `booking` at the `site`
 * `site_id` belongs to the `site` that has a `booking`
 
-## Reviews
+## `reviews`
 
 |  column name  |    type  |             details             |
 |:-------------:|:--------:|:-------------------------------:|
