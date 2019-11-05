@@ -1,6 +1,6 @@
 Welcome to the Flipcamp wiki!
 
-[Flipcamp Live](dummysite)
+[Flipcamp Live](https://github.com/ahrampy/Flipcamp/wiki)
 
 # Flipcamp Design Docs
 
