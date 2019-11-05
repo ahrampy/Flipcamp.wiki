@@ -1,5 +1,7 @@
 Welcome to the Flipcamp wiki!
 
+[Flipcamp Live](dummysite)
+
 # Flipcamp Design Docs
 
 * [MVP List](https://github.com/ahrampy/Flipcamp/wiki/MVP-List)
