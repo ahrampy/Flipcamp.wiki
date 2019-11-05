@@ -41,8 +41,8 @@
 | `created at`  | datetime | not null                       |
 | `updated at`  | datetime | not null                       |
 
-* user_id belongs the user that booked the site
-* site_id belongs the site booked
+* `user_id` belongs the `user` that booked the `site`
+* `site_id` belongs the `site` that has a `booking`
 
 ## Reviews
 
