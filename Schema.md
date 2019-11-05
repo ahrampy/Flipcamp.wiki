@@ -41,8 +41,8 @@
 | `created at`  | datetime | not null                       |
 | `updated at`  | datetime | not null                       |
 
-* `user_id` belongs the `user` that has a `booking` at the `site`
-* `site_id` belongs the `site` that has a `booking`
+* `user_id` belongs to the `user` that has a `booking` at the `site`
+* `site_id` belongs to the `site` that has a `booking`
 
 ## Reviews
 
@@ -56,5 +56,5 @@
 | `created at`  | datetime | not null                        |
 | `updated at`  | datetime | not null                        |
 
-* `user_id` belongs the `user` that wrote the `review`
+* `user_id` belongs to the `user` that wrote the `review`
 * `site_id` belongs to the `site` that received a `review`
