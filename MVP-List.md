@@ -1,3 +1,5 @@
+Flipcamp, a clone of Hipcamp, is a site where users can host campsites, book stays at campsites, and review them.
+
 ### 1. Hosting on Heroku (0.5 days)
 
 ### 2. User Authentication (1 day)
