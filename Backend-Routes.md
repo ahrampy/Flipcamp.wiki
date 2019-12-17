@@ -13,9 +13,6 @@
 ### sites
 * GET / api/sites - returns site index
 * GET / api/site/:id - returns site
-* POST / api/sites - creates a site
-* PACTH / api/sites/:id - edits a site
-* DELETE / api/sites/:id - removes a site
 
 ### bookings
 * GET / api/bookings/ - returns a user's site bookings
