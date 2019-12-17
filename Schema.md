@@ -17,11 +17,13 @@
 |:-------------:|:---------:|:---------------------:|
 | `id`          | integer   | not null, primary key |
 | `user_id`     | integer   | not null, foreign key |
-| `title`       | string    | not null, indexed     |
-| `lat`         | float     | not null, indexed     |
-| `lng`         | float     | not null, indexed     |
-| `type`        | string    | not null, indexed     |
-| `cost`        | integer   | not null, indexed     |
+| `title`       | string    | not null              |
+| `title`       | string    | not null              |
+| `description` | string    | not null              |
+| `lat`         | float     | not null              |
+| `lng`         | float     | not null              |
+| `site_type`   | string    | not null              |
+| `cost`        | integer   | not null              |
 | `max_guests`  | integer   | not null              |
 | `created at`  | datetime  | not null              |
 | `updated at`  | datetime  | not null              |
@@ -53,6 +55,7 @@
 | `user_id`     | integer  | not null, indexed, foreign key  |
 | `rating`      | integer  | not null                        |
 | `body`        | string   | not null                        |
+| `recommend`   | string   | not null                        |
 | `created at`  | datetime | not null                        |
 | `updated at`  | datetime | not null                        |
 
