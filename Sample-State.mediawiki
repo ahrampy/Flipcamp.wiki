@@ -4,27 +4,42 @@
     sites: {
       1: {
         id: 1,
+        userId: 1,
         title: "My Backyard",
-        location: "19.422246, -99.179423",
-        type: "camping",
+        lat: 19.422246,
+        lng: -99.179423,
+        siteType: "camping",
         cost: 20,
         maxGuests: 25,
+        img: img,
+        description: "Perfect for a quick nap",
+        created_at: 2019-10-12 01:20:13.112
       },
       2: {
         id: 2,
+        userId: 139,
         title: "Yosemite",
-        location: "Yosemite National Park",
-        type: "camping",
-        cost: 75,
-        maxGuests: 2,
+        lat: 21.456248,
+        lng: -103.573829,
+        siteType: "camping",
+        cost: 45,
+        maxGuests: 4,
+        img: img,
+        description: "Big nice rocks",
+        created_at: 2019-11-03 11:52:17.908
       },
       3: {
         id: 3,
+        userId: 9026,
         title: "Mojave Desert",
-        location: "Mojave National Preserve",
+        lat: 23.583291,
+        lng: -106.183434,
         type: "camping",
-        cost: 35,
-        maxGuests: 4,
+        cost: 20,
+        maxGuests: 8,
+        img: img,
+        description: "Big open spaces",
+        created_at: 2019-12-16 08:43:22.453
       }
     },
     bookings: {
@@ -32,31 +47,33 @@
         id: 11,
         siteId: 1,
         userId: 1,      
-        checkIn: '2019/10/28',
-        checkOut: '2019/11/01',
+        checkIn: '2019-10-28',
+        checkOut: '2019-11-01',
         numGuests: 1
       },
       25: {
         id: 25,
         siteId: 2,
         userId: 7,      
-        checkIn: '1868/6/03',
-        checkOut: '1914/12/24',
+        checkIn: '1868-6-03',
+        checkOut: '1914-12-24',
         numGuests: 1
       }
     },
     reviews: {
       10: {
         siteId: 1,
-        userId: 1,
+        author: "Adrian R"
         rating: 5,
-        body: "Wow, magnificent backyard!"
+        body: "Wow, magnificent backyard!",
+        recommend: true
       },
       11: {
         siteId: 2,
-        userId: 7,
+        author: "John M",
         rating: 5,
-        body: "Can't believe I'm the first person to find this!"
+        body: "Can't believe I'm the first person to find this!",
+        recommend: true
       }
     },
     users: {
@@ -70,7 +87,7 @@
         id: 2,
         firstName: John,
         lastName: Muir,
-        email: hmb@hikers.hike
+        email: hmb@hikers.com
       }
     }
   },
