@@ -63,15 +63,13 @@
     reviews: {
       10: {
         siteId: 1,
-        author: "Adrian R"
-        rating: 5,
+        author: "Adrian R",
         body: "Wow, magnificent backyard!",
         recommend: true
       },
       11: {
         siteId: 2,
         author: "John M",
-        rating: 5,
         body: "Can't believe I'm the first person to find this!",
         recommend: true
       }
