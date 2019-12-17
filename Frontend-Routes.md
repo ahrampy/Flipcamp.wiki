@@ -7,15 +7,11 @@
 
 ## Main Components
 * `/`
-  * `Splash` (Search, SiteIndex, Map)
+  * `Splash` (SiteIndex)
 * `/signin`
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/sites/new`
-  * `SiteForm`
-* `/sites/:id/edit`
-  * `SiteForm`
 * `/sites/:id` (Info, Reviews, Bookings, Map)
   * `SiteShow`
 * `/bookings`
